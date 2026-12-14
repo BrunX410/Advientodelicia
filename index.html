@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestro Diciembre — Calendario de Adviento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ilustraciones decorativas fijas en las esquinas -->
+  <div class="bg-decorations" aria-hidden="true">
+    <!-- Esquina superior izquierda: Ramita de muérdago / hojas de invierno con bayas rojas -->
+    <svg class="decor decor-tl" viewBox="0 0 160 160" fill="none">
+      <path d="M12 18C42 36 68 62 94 98" stroke="#2D4A3E" stroke-width="2.4" stroke-linecap="round" opacity="0.55" />
+      <path d="M44 42C36 22 46 10 62 18C58 32 54 38 44 42Z" fill="#8EA898" opacity="0.65" />
+      <path d="M44 42C24 44 16 58 28 68C38 62 42 52 44 42Z" fill="#749482" opacity="0.6" />
+      <path d="M70 68C64 48 76 36 90 46C84 60 78 64 70 68Z" fill="#9BB3A4" opacity="0.6" />
+      <path d="M70 68C50 72 44 86 56 96C66 88 68 78 70 68Z" fill="#749482" opacity="0.55" />
+      <circle cx="52" cy="54" r="5" fill="#A62626" opacity="0.82" />
+      <circle cx="62" cy="48" r="4" fill="#C43B3B" opacity="0.78" />
+      <circle cx="59" cy="60" r="4.2" fill="#A62626" opacity="0.8" />
+    </svg>
+
+    <!-- Esquina superior derecha: Estrella dorada brillante + destellos -->
+    <svg class="decor decor-tr" viewBox="0 0 140 140" fill="none">
+      <path d="M92 22L97 38L113 43L97 48L92 64L87 48L71 43L87 38L92 22Z" fill="#D4A359" opacity="0.75" />
+      <path d="M52 24L54.5 31.5L62 34L54.5 36.5L52 44L49.5 36.5L42 34L49.5 31.5L52 24Z" fill="#D4A359" opacity="0.55" />
+      <circle cx="114" cy="72" r="2.5" fill="#D4A359" opacity="0.55" />
+      <circle cx="72" cy="70" r="2" fill="#D4A359" opacity="0.45" />
+    </svg>
+
+    <!-- Esquina inferior izquierda: Copo de nieve minimalista y destellos -->
+    <svg class="decor decor-bl" viewBox="0 0 140 140" fill="none">
+      <g stroke="#7B9686" stroke-width="1.8" stroke-linecap="round" opacity="0.5">
+        <path d="M46 68V116" />
+        <path d="M22 92H70" />
+        <path d="M29 75L63 109" />
+        <path d="M63 75L29 109" />
+        <path d="M46 74L40 68M46 74L52 68" />
+        <path d="M46 110L40 116M46 110L52 116" />
+      </g>
+      <circle cx="88" cy="106" r="2.6" fill="#D4A359" opacity="0.55" />
+      <path d="M98 78L100 84L106 86L100 88L98 94L96 88L90 86L96 84L98 78Z" fill="#D4A359" opacity="0.5" />
+    </svg>
+
+    <!-- Esquina inferior derecha: Sobre sellado con lacre rojo -->
+    <svg class="decor decor-br" viewBox="0 0 150 150" fill="none">
+      <g transform="translate(46 58) rotate(-8)">
+        <rect x="0" y="0" width="76" height="52" rx="8" fill="#FAF5ED" stroke="#CBB7A4" stroke-width="1.8" opacity="0.9" />
+        <path d="M2 4L38 30L74 4" stroke="#CBB7A4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        <circle cx="38" cy="29" r="7.5" fill="#A62626" opacity="0.88" />
+        <circle cx="38" cy="29" r="4.5" stroke="#F5E6D8" stroke-width="1" opacity="0.6" />
+      </g>
+      <circle cx="30" cy="112" r="2.5" fill="#D4A359" opacity="0.55" />
+    </svg>
+  </div>
+
+  <!-- Barra superior flotante de Modo Editor -->
+  <div id="admin-banner" class="admin-banner" hidden>
+    <span class="admin-banner-text">Modo Editor Activo</span>
+    <button type="button" id="exit-admin-btn" class="admin-exit-btn">Salir del modo editor</button>
+  </div>
+
+  <main class="app-shell">
+    <!-- Encabezado editorial -->
+    <header class="hero">
+      <p class="hero-kicker">DE BRUNO &bull; DICIEMBRE 2026</p>
+      <h1 id="main-title" class="hero-title">Nuestro Diciembre</h1>
+      <p class="hero-subtitle">
+        Un pedacito de nosotros, detrás de cada puerta
+        <span class="heart-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" />
+          </svg>
+        </span>
+      </p>
+    </header>
+
+    <!-- Contenedor tipo papel fino para la cuadrícula -->
+    <section class="calendar-paper" aria-label="Calendario de Adviento">
+      <div id="calendar-grid" class="calendar-grid"></div>
+    </section>
+  </main>
+
+  <!-- Notificación Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Animación de caja de regalo abriéndose -->
+  <div id="gift-overlay" class="gift-overlay" aria-hidden="true" hidden>
+    <div class="gift-stage">
+      <div class="gift-sparkles">
+        <span>✨</span><span>✦</span><span>✨</span>
+      </div>
+      <div class="gift-box">
+        <div class="gift-lid">
+          <div class="gift-bow"></div>
+          <div class="gift-lid-band"></div>
+        </div>
+        <div class="gift-body">
+          <div class="gift-ribbon-v"></div>
+          <div class="gift-ribbon-h"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal discreto de clave secreta (4 dígitos) -->
+  <div id="pin-modal" class="modal modal--center" role="dialog" aria-modal="true" aria-labelledby="pin-modal-title" hidden>
+    <div class="modal-backdrop" id="pin-backdrop"></div>
+    <div class="pin-card">
+      <h2 id="pin-modal-title" class="pin-title">Acceso de Editor</h2>
+      <p class="pin-subtitle">Ingresa tu clave secreta de 4 dígitos</p>
+      <form id="pin-form" class="pin-form">
+        <input
+          type="password"
+          id="pin-input"
+          class="pin-input"
+          inputmode="numeric"
+          maxlength="4"
+          pattern="[0-9]*"
+          placeholder="••••"
+          autocomplete="off"
+          required
+        />
+        <p id="pin-error" class="pin-error" hidden>Clave incorrecta</p>
+        <div class="pin-actions">
+          <button type="button" id="pin-cancel" class="btn-secondary">Cancelar</button>
+          <button type="submit" class="btn-primary">Entrar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal de Carta / Sorpresa -->
+  <div id="letter-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div id="modal-sheet" class="modal-sheet">
+      <div class="modal-topbar">
+        <span class="modal-topbar-label">Tu sorpresa</span>
+        <div class="modal-topbar-actions">
+          <button type="button" id="toggle-editor-btn" class="modal-edit-btn" hidden>Editar / Decorar este día</button>
+          <button type="button" id="modal-close" class="modal-close-btn">Cerrar</button>
+        </div>
+      </div>
+
+      <article id="modal-content" class="modal-content">
+        <p id="modal-date" class="modal-date"></p>
+        <div id="modal-icon" class="modal-icon" aria-hidden="true"></div>
+        <h2 id="modal-title" class="modal-title"></h2>
+        <div id="modal-message" class="modal-message"></div>
+
+        <figure id="modal-figure" class="modal-figure" hidden>
+          <img id="modal-image" class="modal-image" src="" alt="" loading="lazy" />
+        </figure>
+
+        <!-- Panel inline de edición (solo visible en Modo Editor) -->
+        <section id="editor-panel" class="editor-panel" hidden>
+          <h3 class="editor-heading">Personalizar este día</h3>
+
+          <div class="editor-field">
+            <label for="edit-theme">Tema de la carta</label>
+            <select id="edit-theme">
+              <option value="clasico">Clásico Crema</option>
+              <option value="vino">Rojo Vino Navideño</option>
+              <option value="bosque">Verde Bosque</option>
+              <option value="rosa">Rosa Romántico</option>
+              <option value="dorado">Dorado Festivo</option>
+            </select>
+          </div>
+
+          <div class="editor-field">
+            <label for="edit-sticker">Sticker de cabecera</label>
+            <select id="edit-sticker">
+              <option value="sobre">Sobre (clásico)</option>
+              <option value="corazon">Corazón</option>
+              <option value="estrella">Estrella</option>
+              <option value="muerdago">Muérdago</option>
+              <option value="regalo">Regalo</option>
+              <option value="copo">Copo de nieve</option>
+            </select>
+          </div>
+
+          <div class="editor-field">
+            <label for="edit-title">Título</label>
+            <input type="text" id="edit-title" />
+          </div>
+
+          <div class="editor-field">
+            <label for="edit-message">Mensaje</label>
+            <textarea id="edit-message" rows="5"></textarea>
+          </div>
+
+          <div class="editor-field">
+            <label for="edit-image">Ruta o URL de imagen</label>
+            <input type="text" id="edit-image" placeholder="imagenes/dia-01.jpg" />
+          </div>
+
+          <div class="editor-field">
+            <label for="edit-image-file">O previsualizar foto desde tu dispositivo</label>
+            <input type="file" id="edit-image-file" accept="image/*" />
+          </div>
+
+          <button type="button" id="copy-day-code-btn" class="btn-primary btn-full">
+            Exportar / Copiar código para dias.js
+          </button>
+        </section>
+      </article>
+    </div>
+  </div>
+
+  <script src="dias.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
