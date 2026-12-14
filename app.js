@@ -18,6 +18,10 @@
     'wine'
   ];
 
+  // Temas de carta y stickers para rotación progresiva
+  const LETTER_THEMES = ['clasico', 'vino', 'bosque', 'rosa', 'dorado'];
+  const STICKER_KEYS = ['sobre', 'corazon', 'estrella', 'muerdago', 'regalo', 'copo'];
+
   // Stickers SVG para la cabecera de la carta
   const STICKERS = {
     sobre: `<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="M22 6l-10 7L2 6"/></svg>`,
@@ -123,9 +127,17 @@
     }, 2800);
   }
 
+  function getDefaultTheme(dayNumber) {
+    return LETTER_THEMES[(dayNumber - 1) % LETTER_THEMES.length];
+  }
+
+  function getDefaultSticker(dayNumber) {
+    return STICKER_KEYS[(dayNumber - 1) % STICKER_KEYS.length];
+  }
+
   function applyModalThemeAndContent(dayData) {
-    const theme = dayData.tema || 'clasico';
-    const sticker = dayData.sticker || 'sobre';
+    const theme = dayData.tema || getDefaultTheme(dayData.dia);
+    const sticker = dayData.sticker || getDefaultSticker(dayData.dia);
 
     modalSheetEl.className = `modal-sheet theme-${theme}`;
     modalDateEl.textContent = `${dayData.dia} DE DICIEMBRE`;
@@ -153,8 +165,8 @@
     editorPanelEl.hidden = true;
 
     if (isAdminMode) {
-      editThemeEl.value = dayData.tema || 'clasico';
-      editStickerEl.value = dayData.sticker || 'sobre';
+      editThemeEl.value = dayData.tema || getDefaultTheme(dayData.dia);
+      editStickerEl.value = dayData.sticker || getDefaultSticker(dayData.dia);
       editTitleEl.value = dayData.titulo || '';
       editMessageEl.value = dayData.mensaje || '';
       editImageEl.value = dayData.imagen || '';

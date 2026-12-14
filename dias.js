@@ -107,8 +107,9 @@ No hace falta nada extraordinario cuando estoy a tu lado; hasta compartir un caf
   },
   {
     dia: 14,
-    titulo: "Día 14",
-    mensaje: `Escribe aquí tu mensaje especial para el 14 de diciembre.`,
+    titulo: "Nuevo día, nuevo orgullo",
+    mensaje: `Hoy quiero detenerme a decirte lo orgulloso que estoy de ti. No solo por lo linda que eres y lo bien que la pasamos juntos, sino por la persona que vas siendo cada día, por cómo avanzas, por tu forma de ser y por lo que logras incluso en los días más pesados. A veces uno se queda en las ideas normalitas (como en vernos en el parque, reírnos, jugar o coincidir en un rato tranquilo), pero cuando miro todo lo que haces y cómo sigues adelante, me da muchísima admiración ver tu esfuerzo y tu luz propia 
+Que sepas que aquí tienes a alguien que celebra cada paso tuyo y que se siente genuinamente orgulloso de caminar a tu lado`,
     imagen: ""
   },
   {
