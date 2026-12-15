@@ -138,44 +138,51 @@ Que sepas que aquí tienes a alguien que celebra cada paso tuyo y que se siente 
   },
   {
     dia: 19,
-    titulo: "Día 19",
-    mensaje: `Escribe aquí tu mensaje especial para el 19 de diciembre.`,
+    titulo: "Cada detalle contigo es increible",
+    mensaje: `Hoy quiero detenerme en esos pequeños detalles tuyos que quizá tú pasas por alto, pero que a mí me encantan cada vez más. Me gusta la forma en que te expresas cuando algo te emociona, cómo te ríes de verdad cuando algo te hace gracia y esa manera tan tuya de darle calidez a los momentos más simples. A veces uno se enamora de los grandes gestos, pero con el paso de los días me doy cuenta de que lo que más me atrapa de ti está en lo cotidiano: en cómo escuchas, en cómo acompañas, en lo genuina que eres incluso cuando no intentas impresionar a nadie. Tenerte cerca me ha enseñado a mirar con más cariño las cosas pequeñas, porque desde que estás tú, hasta lo más sencillo tiene un brillo distinto`,
     imagen: ""
   },
   {
     dia: 20,
-    titulo: "Día 20",
-    mensaje: `Escribe aquí tu mensaje especial para el 20 de diciembre.`,
+    titulo: "Chimuelo esperando",
+    mensaje: `Hoy quiero recordarte lo mucho que admiro tu inteligencia y esa mente tan creativa y despierta que tienes. Me encanta ver cómo analizas las cosas, cómo encuentras detalles donde otros no miran y cómo plasmas tu sensibilidad cada vez que te sientas a dibujar, pintar o colorear. Hace poco me acordé de cuando estabas dibujando a Chimuelo en ese cuaderno de Cómo entrenar a tu dragón —aunque todavía lo tengas ahí esperando para terminarlo—, y pensé en lo bonito que es verte concentrada dando forma a tus trazos, con esa mezcla de talento, paciencia e imaginación tan tuya. No importa si un dibujo queda a medias o si lo retomas otro día; lo que más me fascina es ver la pasión y el ingenio que le pones a lo que te gusta. Eres brillante en tu forma de pensar y de crear, y me encanta poder ser testigo de todo ese arte que llevas dentro.`,
     imagen: ""
   },
   {
     dia: 21,
-    titulo: "Día 21",
-    mensaje: `Escribe aquí tu mensaje especial para el 21 de diciembre.`,
+    titulo: "Que bonita te vez siendo feliz",
+    mensaje: `Hoy me quedé pensando en lo tierna que te ves cuando algo te emociona de verdad. Tienes ese corazón tan sensible y sincero que no esconde lo que siente, y cada vez que algo te conmueve o te alegra se te nota en la mirada, en la expresión y en esa forma tan tuya de vivir las cosas con intensidad. Es algo que me enternece muchísimo, sobre todo cuando se acerca la Navidad, una época que te encanta y que parece sacar a flote tu lado más dulce y lleno de ilusión. A veces uno ve a personas que intentan tomárselo todo a la ligera, pero a mí me encanta que tú sientas las cosas tan profundo y que no te dé miedo emocionarte con los detalles bonitos. Ver cómo se te ilumina el gesto cuando algo te llega o te hace feliz es uno de esos regalos que me dan ganas de abrazarte y cuidar esa ternura que llevas dentro.`,
     imagen: ""
   },
   {
     dia: 22,
-    titulo: "Día 22",
-    mensaje: `Escribe aquí tu mensaje especial para el 22 de diciembre.`,
+    titulo: "Eres mil veces mas bella que un campo de rosas",
+    mensaje: `Hoy me acordé de ti pensando en flores, especialmente en las rosas, que sé que son tus favoritas, y en cómo cada vez que te he regalado un ramo ha tenido su propia historia. Me acuerdo perfectamente de la primera vez, cuando te llevé rosas rojas y rosadas, con esa emoción de querer sorprenderte y verte sonreír desde el principio; después llegó la segunda vez, con rosas rojas, blancas y un girasol en medio (que aparte, fueron por delivery jejeje), mezclando esa ternura con un toque distinto; y luego la tercera vez, con esos seis girasoles que parecían hechos a tu medida por toda la luz y la alegría que transmites. Para mí, darte flores nunca ha sido solo un detalle bonito, sino una forma de recordarte lo especial que eres y lo mucho que disfruto verte feliz con algo tan vivo y natural. Me encanta pensar que todavía nos quedan muchos ramos por delante, muchas rosas por regalarte y muchas excusas para seguir celebrando lo que vamos construyendo juntos.`,
     imagen: ""
   },
   {
     dia: 23,
-    titulo: "Día 23",
-    mensaje: `Escribe aquí tu mensaje especial para el 23 de diciembre.`,
+    titulo: "El futuro a tu lado es lo mejor",
+    mensaje: `Hoy me puse a pensar en todo lo que todavía nos queda por vivir juntos, y me dio una ilusión enorme. A veces uno se concentra tanto en el día a día —en vernos en el parque, en reírnos jugando, en compartir un beso o una charla tranquila— que no se detiene a mirar el camino largo que se abre por delante. Me encanta imaginar todas las tardes nuevas que vamos a inventarnos, los lugares que nos falta conocer, los dibujos que vas a terminar, las canciones que vamos a compartir y todas esas pequeñas tradiciones que, sin darnos cuenta, ya estamos empezando a crear. No necesito saber exactamente qué va a pasar en cada mes que viene, porque me basta con saber que quiero recorrerlo a tu lado, cuidando lo que tenemos con el mismo cariño, la misma paciencia y la misma alegría de hoy. Gracias por hacer que mirar hacia adelante se sienta tan bonito y tan lleno de esperanza`,
     imagen: ""
   },
   {
     dia: 24,
-    titulo: "Nochebuena contigo",
-    mensaje: `Llegó la Nochebuena. Gracias por hacer de este año uno de los más bonitos de mi vida. Feliz Navidad, mi amor.`,
+    titulo: "Feliz Navidad Mi Niña",
+    mensaje: `En esta víspera donde todo parece llenarse de luces, encuentros y emociones a flor de piel, me detengo a pensar en lo bonito que es saber que estás en mi vida. A mí la Navidad siempre me ha parecido un momento especial para agradecer, y hoy mi primer pensamiento de gratitud eres tú: por estos meses compartidos, por lo natural que se siente estar a tu lado, por las risas que nacen sin buscarlas y por esa ternura tan tuya que hace que todo se sienta más cálido. No importa cuántas luces haya encendidas ni qué tan ajetreados sean estos días; lo que más me conmueve es la calma y la alegría de saber que tenemos un espacio nuestro, lleno de cariño sincero y de cosas sencillas que significan muchísimo. Ojalá esta noche te regale paz, abrazos que abriguen el alma y esa emoción bonita que tanto te caracteriza, sabiendo que aquí tienes a alguien que te quiere, te admira y se alegra profundamente de coincidir contigo y esa persona creo que sabes quien es, mi licia linda`,
     imagen: ""
   },
   {
     dia: 25,
-    titulo: "Feliz Navidad",
-    mensaje: `El mejor regalo de este diciembre eres tú. Te quiero hoy y siempre.`,
+    titulo: "Eres totalmente increible, Alicia",
+    mensaje: `Alicia, desde que todo esto comenzo he sentido muchas cosas. La mayoria de esas cosas me las provocaste tu, me haz hecho darme cuenta de demasiadas cosas, ya te lo he dicho muchas veces, pero quiero volverlo a decir:
+Eres mucho mas que mi novia, eres mi mejor amiga, mi confidente, mi consejera, mi psicologa, y a este punto, eres mi felicidad, no tienes de idea las veces que te pienso, que te deseo, que te imagino y quisiera tenerte conmigo a mi lado, eres mucho mas de lo que pedi, y por eso mismo me inspiras a ser mejor, quiero volverme digno de ser tuyo, porque desde mis ojos, tu eres la chica mas preciosa de todo el mundo, a tal punto que mi meta es poder conquistarte cada dia mas, poder escuchar tus risas, tu voz, ver tu sonrisa, tu carita de felicidad y mucho mas, por eso licia, gracias por escoger a este chico que esta locamente enamorado de ti
+Te quiero mucho, mi licia
+
+APARTE
+te dejo este link de aqui para que entres una vez termines de leer esto, ve directo
+
+https://brunx410.github.io/Para-Licia/`,
     imagen: ""
   }
 ];
